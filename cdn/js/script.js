@@ -342,7 +342,9 @@ $(function () {
   var welcome = document.getElementById('welcome');
   var ext = webpSupported ? 'webp' : 'jpg';
   var host = window.location.protocol === 'file:' ? 'file:///Users/jessemazur/Code/mazureth/public/cdn/images/' : 'https://mazureth.com/cdn/images/';
-  if (month === 11 || month === 0 || month === 1) {
+  if (!welcome) {
+    // subpages have no hero
+  } else if (month === 11 || month === 0 || month === 1) {
     welcome.style.backgroundImage = "url('" + host + "hero-winter." + ext + "')";
   } else if (month === 2 || month === 3 || month === 4) {
     welcome.style.backgroundImage = "url('" + host + "hero-spring." + ext + "')";
