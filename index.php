@@ -423,7 +423,7 @@
       </p>
 
     </div>
-    <p class="copyright">&copy; 2003 - <? echo date("Y"); ?> Mazureth LLC. All Rights Reserved</p>
+    <p class="copyright">&copy; 2003 - <?php echo date("Y"); ?> Mazureth LLC. All Rights Reserved</p>
   </section>
 
 </div>

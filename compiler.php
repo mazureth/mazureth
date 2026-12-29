@@ -83,7 +83,7 @@ if (!class_exists('PHPCompiler')) {
     // Usage
     $sourceDir = __DIR__ . '/'; // Change this to your source directory
     $outputDir = __DIR__ . '/public'; // Change this to your output directory
-    $ignorePaths = ['/.github', '/public']; // Add directories to ignore
+    $ignorePaths = ['/.github', '/public', '/CLAUDE.md']; // Add directories to ignore
 
     $compiler = new PHPCompiler($sourceDir, $outputDir, $ignorePaths);
     $compiler->compile();
